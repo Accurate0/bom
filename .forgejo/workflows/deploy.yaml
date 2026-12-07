@@ -8,10 +8,7 @@ on:
 enable-openid-connect: true
 
 jobs:
-  build:
-    uses: anurag/workflows/.forgejo/workflows/build-push-image.yaml@main
+  publish:
+    uses: anurag/workflows/.forgejo/workflows/publish-app.yaml@main
     with:
-      directory: .
-      image-name: bom
-      build-args: |
-        BINARY_NAME=bom
+      app: bom
